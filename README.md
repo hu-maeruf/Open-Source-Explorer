@@ -27,7 +27,7 @@ The official GSoC site already lists participating organizations and project ide
 - A visible "searches remaining" indicator, reflecting GitHub's unauthenticated rate limit in terms the user actually cares about (searches, not raw API requests)
 - Specific, plain-language error messages for invalid/empty input, nonexistent organizations, rate limiting, and network failures — instead of a silent failure or generic error
 
-## What it deliberately doesn't do
+## What it doesn't do
 
 - No directory of GSoC organizations — the official GSoC site already does this well; this tool assumes you already know the org you're interested in
 - No search by individual GitHub user or personal account — organizations only
