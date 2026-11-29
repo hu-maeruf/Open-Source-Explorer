@@ -35,7 +35,7 @@ The official GSoC site already lists participating organizations and project ide
 
 ## Tech Stack
 
-- **React** (Vite)
+- **React**
 - **Tailwind CSS**
 - **GitHub REST API** (unauthenticated)
 
